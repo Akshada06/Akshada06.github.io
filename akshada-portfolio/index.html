@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshada Duche — Software &amp; AI/ML Engineer</title>
+<meta name="description" content="Akshada Duche: software and AI/ML engineer building agentic and full-stack systems. CS grad student and researcher at UMass Amherst. Open to new grad 2027 roles.">
+<meta property="og:title" content="Akshada Duche — Software &amp; AI/ML Engineer">
+<meta property="og:description" content="Software and AI/ML engineer building agentic and full-stack systems. CS grad student at UMass Amherst.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237A4E2D'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%23FBF7F1' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+p{font-family:Newsreader,Georgia,serif}
+a{color:var(--acc2);text-decoration:none;transition:opacity .2s}a:hover{opacity:.75}
+@keyframes blink{50%{opacity:0}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--acc)}100%{box-shadow:0 0 0 10px transparent}}
+.caret{animation:blink 1s step-end infinite}
+.track{display:flex;width:max-content;animation:marquee 45s linear infinite}
+.track.rev{animation-direction:reverse;animation-duration:55s}
+.marquee:hover .track{animation-play-state:paused}
+.card{transition:transform .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-4px);border-color:var(--acc2)!important}
+.in{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.dot{animation:pulse 1.6s ease-out infinite}
+.ic-li,.ic-gh{display:inline-block;width:20px;height:20px;flex:0 0 auto;background:var(--muted);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.ic-li{--m:url(assets/linkedin.png)}.ic-gh{--m:url(assets/github.png)}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@media (max-width:700px){.navlinks{display:none!important}.herosec{padding-top:36px!important;padding-bottom:56px!important;gap:40px!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--bg:#F3ECE2;--card:#FBF7F1;--line:#E0D3C2;--text:#2B2118;--soft:#4A3B2E;--muted:#6B5A4A;--acc:#7A4E2D;--acc2:#8C4A2F;--on-acc:#FBF7F1}
+html.dark{--bg:#0E1020;--card:#161A33;--line:#2A2F52;--text:#ECEBFF;--soft:#C9CCE4;--muted:#9DA3C2;--acc:#B9A8FF;--acc2:#7CC4FF;--on-acc:#0E1020}
+body{background:var(--bg)}
+html.dark .ic-moon{display:none}
+html:not(.dark) .ic-sun{display:none}
+[data-toggle][aria-expanded="true"] svg{transform:rotate(90deg)!important}
+</style>
+</head>
+<body>
+<div id="app" style="background: var(--bg); color: var(--text); font-family: 'Inter Tight', system-ui, sans-serif; min-height: 100vh; transition: background .5s, color .5s">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; border-bottom: 1px solid var(--line)">
+<a href="#top" style="font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 16px; color: var(--text)">akshada<span style="color: var(--acc)">.</span>duche</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<nav class="navlinks" style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+<a href="#experience" style="color: var(--muted); padding: 12px 0">01. experience</a>
+<a href="#education" style="color: var(--muted); padding: 12px 0">02. education</a>
+<a href="#work" style="color: var(--muted); padding: 12px 0">03. projects</a>
+<a href="#contact" style="color: var(--muted); padding: 12px 0">04. contact</a>
+</nav>
+<button id="themeBtn" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); border-radius: 999px; color: var(--text); cursor: pointer; transition: all .3s">
+<svg class="ic-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+<svg class="ic-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+</button>
+</div>
+</header>
+
+<section id="top" class="herosec" style="padding: 96px 0 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="in" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--soft)"><span class="dot" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Open to new grad 2027 roles</div>
+<div class="in" style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: var(--muted)">hi, I'm</div>
+<h1 class="in" style="margin: 0; font-size: clamp(48px, 7vw, 88px); line-height: 1.02; font-weight: 700; letter-spacing: -0.04em; animation-delay: .08s">AKSHADA DUCHE</h1>
+<p class="in" style="margin: 0; font-size: 21px; line-height: 1.55; color: var(--soft); max-width: 600px; animation-delay: .24s">Software &amp; AI/ML engineer building agentic and full-stack systems.<span style="display: block; margin-top: 6px; font-size: 18px; color: var(--muted)">CS grad student and researcher at UMass Amherst.</span></p>
+<div class="in" style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; animation-delay: .32s">
+<a href="https://drive.google.com/file/d/1UUk1yO9BSqAWt3kMn5FD8XWC9WMhIHWr/view?usp=sharing" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: var(--acc); color: var(--on-acc); font-weight: 600; font-size: 15px; border-radius: 6px">Resume ↗</a>
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid var(--line); color: var(--text); font-weight: 500; font-size: 15px; border-radius: 6px">Get in touch</a>
+</div>
+</div>
+
+<figure class="in" style="flex: 1 1 360px; max-width: 440px; min-width: 0; margin: 0 14px 14px auto; position: relative; animation-delay: .4s">
+<div aria-hidden="true" style="position: absolute; inset: 0; transform: translate(14px, 14px); border: 1.5px solid var(--acc); border-radius: 18px"></div>
+<img src="assets/headshot.jpg" alt="Portrait photo" style="position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; border: 1px solid var(--line)">
+</figure>
+</section>
+
+</div>
+<div class="marquee" aria-label="Tech stack" style="border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0; margin-top: 8px; overflow: hidden; display: flex; flex-direction: column; gap: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: var(--soft)">
+<div class="track"><span style="padding: 0 20px; white-space: nowrap">Python <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">C++ <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Java <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">JavaScript <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">SQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">PyTorch <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Transformers <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Hugging Face <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">LLMs <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Python <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">C++ <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Java <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">JavaScript <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">SQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">PyTorch <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Transformers <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Hugging Face <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">LLMs <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Python <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">C++ <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Java <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">JavaScript <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">SQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">PyTorch <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Transformers <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Hugging Face <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">LLMs <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Python <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">C++ <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Java <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">JavaScript <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">SQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">PyTorch <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Transformers <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">Hugging Face <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap">LLMs <span style="color: var(--acc); padding-left: 36px">✦</span></span></div>
+<div class="track rev"><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Spring Boot <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">FastAPI <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">React <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Vue.js <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">PostgreSQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">MySQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">AWS <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Azure <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">CI/CD <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Git <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Spring Boot <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">FastAPI <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">React <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Vue.js <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">PostgreSQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">MySQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">AWS <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Azure <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">CI/CD <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Git <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Spring Boot <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">FastAPI <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">React <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Vue.js <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">PostgreSQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">MySQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">AWS <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Azure <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">CI/CD <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Git <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Spring Boot <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">FastAPI <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">React <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Vue.js <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">PostgreSQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">MySQL <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">AWS <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Azure <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">CI/CD <span style="color: var(--acc); padding-left: 36px">✦</span></span><span style="padding: 0 20px; white-space: nowrap; color: var(--muted)">Git <span style="color: var(--acc); padding-left: 36px">✦</span></span></div>
+</div>
+
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+
+
+<section id="experience" class="reveal" style="padding: 112px 0 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; gap: 16px"><span style="font-family: 'IBM Plex Mono', monospace; color: var(--acc); font-size: 15px">01.</span><h2 style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -0.01em">Experience</h2></div>
+<div style="position: relative; padding-left: 52px">
+<div aria-hidden="true" style="position: absolute; left: 13px; top: 34px; bottom: -44px; width: 2px; background: linear-gradient(to bottom, var(--line) 0%, var(--line) 75%, transparent 100%)"></div>
+<div class="in" style="position: relative; padding: 22px 0 34px; animation-delay: 0s">
+<span aria-hidden="true" style="position: absolute; left: -52px; top: 24px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg); transition: top .3s"><span class="dot" style="width: 13px; height: 13px; border-radius: 50%; background: var(--acc)"></span></span>
+<div style="display: flex; flex-direction: column; gap: 18px; border-radius: 14px; transition: background .35s ease, padding .35s ease; background: transparent; padding: 0">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px"><span style="font-size: 24px; font-weight: 600; letter-spacing: -0.01em">Graduate Student Researcher</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap; color: var(--muted)">June 2026 — August 2026</span></div>
+<div style="font-size: 18px; color: var(--acc); transition: color .3s">CIIR Lab · University of Massachusetts Amherst</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; margin-top: 4px"><p style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--soft); transition: color .3s">Worked on extending the Hypencoder retrieval model to use multiple vectors per document instead of one.</p></div>
+</div>
+</div>
+</div>
+<div class="in" style="position: relative; padding: 22px 0 34px; animation-delay: .08s">
+<span aria-hidden="true" style="position: absolute; left: -52px; top: 24px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--card); transition: top .3s"><span style="width: 13px; height: 13px; border-radius: 50%; background: var(--acc); opacity: 0.45"></span></span>
+<div style="display: flex; flex-direction: column; gap: 18px; border-radius: 14px; transition: background .35s ease, padding .35s ease; background: transparent; padding: 0">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px"><button data-toggle="abn" type="button" aria-expanded="false" style="background: none; border: 0; padding: 0; margin: 0; font: inherit; text-align: left; cursor: pointer; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--text); transition: color .3s">Software Engineer</button><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap; color: var(--muted)">October 2023 — August 2025</span></div>
+<div style="font-size: 18px; color: var(--acc); transition: color .3s">ABN AMRO Bank (TCS)</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; margin-top: 4px"><button data-toggle="abn" type="button" aria-expanded="false" aria-label="Show highlights" title="Show highlights" style="flex: 0 0 auto; width: 32px; height: 32px; margin: -3px 0 0 -8px; padding: 0; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 0; color: var(--acc); cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .25s ease; transform: rotate(0deg)"><path d="M9 6l6 6-6 6"></path></svg></button><p style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--soft); transition: color .3s">Built and maintained backend services, data pipelines and release tooling for production banking systems.</p></div>
+</div>
+<div data-panel="abn" hidden>
+<ul class="in" style="min-width: 0; margin: 0; padding: 0 0 0 28px; max-width: 940px; animation-duration: .45s; list-style: none; display: flex; flex-direction: column; gap: 12px; font-family: Newsreader, Georgia, serif; font-size: 18px; line-height: 1.55; color: var(--soft)">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: var(--acc)">—</span><span>Cut average API response time by 25% by optimizing Spring Boot services and database queries.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: var(--acc)">—</span><span>Built serverless data pipelines for 1,000+ users, reducing operating costs by 30%, and ETL workflows processing 100K+ banking records.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: var(--acc)">—</span><span>Rebuilt a production banking app in Java, Spring Boot and Vue.js, improving reliability by 20%, and sped up deployments by 40% with automated CI/CD.</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="in" style="position: relative; padding: 22px 0 34px; animation-delay: .16s">
+<span aria-hidden="true" style="position: absolute; left: -52px; top: 24px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--card); transition: top .3s"><span style="width: 13px; height: 13px; border-radius: 50%; background: var(--acc); opacity: 0.45"></span></span>
+<div style="display: flex; flex-direction: column; gap: 18px; border-radius: 14px; transition: background .35s ease, padding .35s ease; background: transparent; padding: 0">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px"><button data-toggle="nord" type="button" aria-expanded="false" style="background: none; border: 0; padding: 0; margin: 0; font: inherit; text-align: left; cursor: pointer; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--text); transition: color .3s">Software Developer Intern</button><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap; color: var(--muted)">February 2023 — June 2023</span></div>
+<div style="font-size: 18px; color: var(--acc); transition: color .3s">Nordea Bank (TCS)</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; margin-top: 4px"><button data-toggle="nord" type="button" aria-expanded="false" aria-label="Show highlights" title="Show highlights" style="flex: 0 0 auto; width: 32px; height: 32px; margin: -3px 0 0 -8px; padding: 0; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 0; color: var(--acc); cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition: transform .25s ease; transform: rotate(0deg)"><path d="M9 6l6 6-6 6"></path></svg></button><p style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--soft); transition: color .3s">Designed and developed web-based applications for managing enterprise resources and critical parameters.</p></div>
+</div>
+<div data-panel="nord" hidden>
+<ul class="in" style="min-width: 0; margin: 0; padding: 0 0 0 28px; max-width: 940px; animation-duration: .45s; list-style: none; display: flex; flex-direction: column; gap: 12px; font-family: Newsreader, Georgia, serif; font-size: 18px; line-height: 1.55; color: var(--soft)">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: var(--acc)">—</span><span>Updated web apps using Java, Spring Boot, Vue.js, SQL and REST APIs, which cut manual work by 35%.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: var(--acc)">—</span><span>Tested REST APIs with Postman and fixed integration issues before each release.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="education" class="reveal" style="padding: 24px 0 88px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; gap: 16px"><span style="font-family: 'IBM Plex Mono', monospace; color: var(--acc); font-size: 15px">02.</span><h2 style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -0.01em">Education</h2></div>
+<div style="position: relative; padding-left: 52px">
+<div aria-hidden="true" style="position: absolute; left: 13px; top: -30px; bottom: 40px; width: 2px; background: linear-gradient(to bottom, transparent 0%, var(--line) 35%, var(--line) 100%)"></div>
+<div class="in" style="position: relative; display: flex; flex-direction: column; gap: 8px; padding: 22px 0 34px; animation-delay: 0s">
+<span aria-hidden="true" style="position: absolute; left: -52px; top: 24px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg)"><span class="dot" style="width: 13px; height: 13px; border-radius: 50%; background: var(--acc)"></span></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px"><span style="font-size: 24px; font-weight: 600; letter-spacing: -0.01em">Master of Science in Computer Science</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">August 2025 — May 2027</span></div>
+<div style="font-size: 18px; color: var(--acc)">University of Massachusetts Amherst · 3.7/4.0</div>
+<p style="margin: 4px 0 0; font-size: 18px; line-height: 1.55; color: var(--soft); max-width: 980px">Machine Learning · Neural Networks · Advanced NLP · Applied IR · Applied Statistics · Technical Project Management</p>
+</div>
+<div class="in" style="position: relative; display: flex; flex-direction: column; gap: 8px; padding: 22px 0 34px; animation-delay: .08s">
+<span aria-hidden="true" style="position: absolute; left: -52px; top: 24px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--card)"><span style="width: 13px; height: 13px; border-radius: 50%; background: var(--acc); opacity: 0.45"></span></span>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px"><span style="font-size: 24px; font-weight: 600; letter-spacing: -0.01em">Bachelor of Engineering in Computer Engineering</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); white-space: nowrap">August 2019 — June 2023</span></div>
+<div style="font-size: 18px; color: var(--acc)">University of Mumbai · 3.8/4.0</div>
+<p style="margin: 4px 0 0; font-size: 18px; line-height: 1.55; color: var(--soft); max-width: 980px">Operating Systems · Data Structures · Algorithms · Database Systems · Distributed Systems · Software Engineering</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted)">publication</span><a href="https://ieeexplore.ieee.org/document/10393690" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--text)">Blockchain-Based Healthcare System <span style="color: var(--acc2)">↗</span></a><span style="font-size: 14px; color: var(--muted)">IEEE ICACTA 2023</span></div>
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted)">award</span><span style="font-size: 16px; font-weight: 600; line-height: 1.35">2nd Place, Smart India Hackathon</span><span style="font-size: 14px; color: var(--muted)">Grand Finale 2022</span></div>
+<div class="card" style="background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted)">certifications</span><a href="https://learn.microsoft.com/en-us/users/akshadaduche-5936/credentials/855634ebe3e5c071" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--text)">Power BI Data Analyst Associate <span style="color: var(--acc2)">↗</span></a><a href="https://learn.microsoft.com/en-us/users/akshadaduche-5936/credentials/3e0b50ae783db45f" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--text)">Azure Fundamentals <span style="color: var(--acc2)">↗</span></a></div>
+</div>
+</section>
+
+<section id="work" class="reveal" style="padding: 48px 0 56px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; align-items: baseline; gap: 16px"><span style="font-family: 'IBM Plex Mono', monospace; color: var(--acc); font-size: 15px">03.</span><h2 style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -0.01em">Projects</h2></div>
+</div>
+<div style="display: flex; flex-direction: column">
+
+<div class="in" style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid var(--line); animation-duration: .5s">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px"><span style="font-size: 19px; font-weight: 600">Early Wildfire Smoke Detection: Can RL Learn When to Ring?</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">2026</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft)">Tested RL variants that learn when to raise an early wildfire alarm, cutting false alarms from about 30% to 17% over single-frame alerts.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">PyTorch</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">YOLOv8</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">DeiT</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">ResNet50</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">RL</span>
+<a href="https://github.com/Akshada06/Early-Wildfire-Detection" target="_blank" rel="noopener" style="font-size: 13px; padding: 6px 0; margin-left: auto">code ↗</a>
+</div>
+</div>
+
+<div class="in" style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid var(--line); animation-duration: .5s">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px"><span style="font-size: 19px; font-weight: 600">Agentic EntityLens</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">2026</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft)">Designed an agentic search pipeline that turns open-ended web questions into clean tables of entities you can review and export.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">Python</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">LLMs</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">FastAPI</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">Streamlit</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">Web Scraping</span>
+<a href="https://github.com/Akshada06/Agentic_EntityLens" target="_blank" rel="noopener" style="font-size: 13px; padding: 6px 0; margin-left: auto">code ↗</a>
+</div>
+</div>
+
+<div class="in" style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid var(--line); animation-duration: .5s">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px"><span style="font-size: 19px; font-weight: 600">Campus Sustainability Tracker</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">2026</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft)">Developed a full-stack dashboard that tracks and forecasts campus energy, water, waste and CO₂ use, with alerts and reports.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">React</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">TypeScript</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">FastAPI</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">PostgreSQL</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">XGBoost</span>
+<a href="https://github.com/DSahir/Campus-Sustainability-Tracker" target="_blank" rel="noopener" style="font-size: 13px; padding: 6px 0; margin-left: auto">code ↗</a>
+</div>
+</div>
+
+<div class="in" style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid var(--line); animation-duration: .5s">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px"><span style="font-size: 19px; font-weight: 600">YesReply</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">2025</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft)">Created a paid email platform where senders pay a small fee to reach you, with automatic refunds and AI email summaries.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">FastAPI</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">React</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">PostgreSQL</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">Stripe</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">AWS SES</span>
+<a href="https://github.com/Akshada06/yes-reply" target="_blank" rel="noopener" style="font-size: 13px; padding: 6px 0; margin-left: auto">code ↗</a>
+</div>
+</div>
+
+<div class="in" style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid var(--line); animation-duration: .5s">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px"><span style="font-size: 19px; font-weight: 600">Multi-Stage Cyberbullying Detection</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">2025</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft)">Fine-tuned RoBERTa to spot cyberbullying using emotion and sarcasm cues, reaching 85% accuracy on 200K+ posts.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">PyTorch</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">RoBERTa</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">Transformers</span><span style="padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--acc2)">NLP</span>
+<a href="https://github.com/Akshada06/Multi-Stage-Cyberbullying-Detection-with-Emotions-Sarcasm" target="_blank" rel="noopener" style="font-size: 13px; padding: 6px 0; margin-left: auto">code ↗</a>
+</div>
+</div>
+
+</div>
+</section>
+
+
+
+<section id="contact" class="reveal" style="padding: 48px 0 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="font-family: 'IBM Plex Mono', monospace; color: var(--acc); font-size: 15px">04. contact</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-size: clamp(34px, 5vw, 60px); font-weight: 600; letter-spacing: -0.02em; max-width: 860px; line-height: 1.1">Working on something <span style="color: var(--acc); font-family: Newsreader, Georgia, serif; font-style: italic; font-weight: 400">interesting</span>? Let's talk.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 600px">I'm looking for new grad 2027 roles in software engineering, AI/ML and forward deployed engineering.</p>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; font-size: 17px; align-self: center">
+<a href="mailto:aduche@umass.edu" style="display: flex; align-items: center; gap: 14px; padding: 10px 0; color: var(--text)"><svg width="20" height="20" style="color: var(--muted); flex: 0 0 auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>aduche@umass.edu</a>
+<a href="https://www.linkedin.com/in/akshada-duche/" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; padding: 10px 0; color: var(--text)"><span class="ic-li" aria-hidden="true"></span>LinkedIn</a>
+<a href="https://github.com/Akshada06" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; padding: 10px 0; color: var(--text)"><span class="ic-gh" aria-hidden="true"></span>GitHub</a>
+</div>
+</div>
+</section>
+
+<footer style="padding: 28px 0 40px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted)">
+<span>© 2026 Akshada Duche</span>
+<a href="#top" style="color: var(--acc)">back to top ↑</a>
+</footer>
+
+</div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  function setDark(d){root.classList.toggle('dark',d);var l=d?'Switch to light theme':'Switch to dark theme';btn.setAttribute('aria-label',l);btn.title=l;try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}}
+  try{if(localStorage.getItem('theme')==='dark')setDark(true)}catch(e){}
+  btn.addEventListener('click',function(){setDark(!root.classList.contains('dark'))});
+  document.querySelectorAll('[data-toggle]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-toggle'), p=document.querySelector('[data-panel="'+id+'"]'), open=p.hasAttribute('hidden');
+      if(open)p.removeAttribute('hidden');else p.setAttribute('hidden','');
+      document.querySelectorAll('[data-toggle="'+id+'"]').forEach(function(x){x.setAttribute('aria-expanded',open?'true':'false');if(x.hasAttribute('aria-label')){var l=open?'Hide highlights':'Show highlights';x.setAttribute('aria-label',l);x.title=l;}});
+    });
+  });
+})();
+</script>
+</body>
+</html>
